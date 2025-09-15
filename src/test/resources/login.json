@@ -1,0 +1,26 @@
+[
+    {
+        "username": "admin",
+        "password": "123",
+        "expectedStatus": 200,
+        "expectedMessage": "Login successful"
+    },
+    {
+        "username": "user",
+        "password": "wrong",
+        "expectedStatus": 401,
+        "expectedMessage": "Invalid credentials"
+    },
+    {
+        "username": "admin",
+        "password": "wrong",
+        "expectedStatus": 401,
+        "expectedMessage": "Invalid credentials"
+    },
+    {
+        "username": "unknown",
+        "password": "123",
+        "expectedStatus": 401,
+        "expectedMessage": "Invalid credentials"
+    }
+]
